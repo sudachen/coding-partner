@@ -1,0 +1,12 @@
+.idea/
+.vscode/
+
+*.so
+*.test
+.env
+
+*.out
+coverage.*
+*.coverprofile
+profile.cov
+
